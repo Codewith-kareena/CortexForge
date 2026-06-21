@@ -1,0 +1,11 @@
+# Contributing to CortexForge
+
+We love your input! We want to make contributing to CortexForge as easy and transparent as possible.
+
+## Pull Request Process
+1. Ensure any install or build dependencies are removed before the end of the layer when doing a build.
+2. Update the README.md with details of changes to the interface.
+3. You may merge the Pull Request in once you have the sign-off of two other developers.
+
+## Development Setup
+Refer to `docs/deployment/docker-guide.md` to spin up your local environment.
